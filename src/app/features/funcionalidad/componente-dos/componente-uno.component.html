@@ -1,0 +1,9 @@
+<StackLayout>
+  <Label [text]="plataformaMensaje" class="titulo"></Label>
+
+  <ListView [items]="items">
+    <ng-template let-item="item">
+      <Label [text]="item" class="item-lista"></Label>
+    </ng-template>
+  </ListView>
+</StackLayout>

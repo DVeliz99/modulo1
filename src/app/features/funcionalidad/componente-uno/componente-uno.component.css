@@ -1,0 +1,10 @@
+.titulo {
+  font-weight: bold;
+  font-size: 20;
+  margin-bottom: 10;
+}
+
+.item-lista {
+  font-size: 16;
+  margin: 5 0;
+}
